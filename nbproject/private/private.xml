@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/Database/ConnectionFactory.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/DAO/CarDAO.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/DAO/CustomerDAO.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/DAO/SupplierDAO.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/DAO/UserDAO.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/DTO/CarDTO.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/DTO/CustomerDTO.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/DTO/SupplierDTO.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/DTO/UserDTO.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/BookListPage.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/BookPage.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/CarPage.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/CustomerPage.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/CurrentStockPage.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/Dashboard.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/HomePage.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/LoginPage.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/PurchasePage.java</file>
+            <file>file:/C:/Users/Elshaday/Desktop/car-rental/src/com/carrental/UI/RentPage.java</file>
+        </group>
+    </open-files>
+</project-private>
